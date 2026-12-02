@@ -20,4 +20,4 @@ On-time means `delivery_minutes <= 10`; denominator is delivered orders only. Ca
 
 ## Dashboard Preview
 
-![Blinkit SLA Dashboard](blinkit_dashboard.png)
+![Blinkit SLA Dashboard](blinkitdashboard.png)
