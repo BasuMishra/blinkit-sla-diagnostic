@@ -16,3 +16,8 @@ On-time means `delivery_minutes <= 10`; denominator is delivered orders only. Ca
 ## Interactive Tableau Dashboard
 
 [View Blinkit SLA Diagnostic Dashboard](https://public.tableau.com/app/profile/vasu.mishra5267/viz/W1DAILYTREND/W6-ExecutiveDashboard?publish=yes&showOnboarding=true)
+
+
+## Dashboard Preview
+
+![Blinkit SLA Dashboard](blinkit_dashboard.png)
