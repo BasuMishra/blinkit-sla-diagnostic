@@ -16,4 +16,3 @@ On-time means `delivery_minutes <= 10`; denominator is delivered orders only. Ca
 
 
 
-
